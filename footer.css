@@ -4,7 +4,7 @@
 .stagnum-footer *{box-sizing:border-box}
 .stagnum-footer .footer-wrap{width:min(1300px,88%);margin:auto;display:grid;grid-template-columns:minmax(150px,.8fr) repeat(3,minmax(170px,1fr));gap:32px;align-items:start}
 .stagnum-footer .footer-wrap>a{display:inline-flex;align-items:flex-start;width:max-content;overflow:visible}
-.stagnum-footer .footer-wrap>a>img{display:block;width:44px;height:auto;max-width:44px;max-height:none;object-fit:contain;object-position:center;filter:none;opacity:1;background:transparent;border:0;border-radius:0}
+.stagnum-footer .footer-wrap>a>img{display:block;width:64px;height:auto;max-width:64px;max-height:none;object-fit:contain;object-position:center;filter:none;opacity:1;background:transparent;border:0;border-radius:0}
 .stagnum-footer .footer-column{min-width:0}
 .stagnum-footer .footer-column h2{display:flex;align-items:center;gap:9px;font:700 12px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#7bcce5;margin:4px 0 18px}
 .stagnum-footer .footer-column h2 svg{width:18px;height:18px;flex:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
