@@ -13,7 +13,17 @@ O contêiner **GTM-NCB7TT8T** está integrado e é carregado **somente após o c
 - Não existe fingerprint por canvas, fontes, hardware, IP, user-agent ou combinações de sinais.
 - O botão “Preferências de cookies” fica disponível no rodapé.
 
-## Eventos disponíveis no `window.dataLayer`
+## GA4 e eventos comerciais
+
+Destino GA4: G-H6ZYV18YC9. Tag principal publicada pelo responsável do contêiner.
+
+Eventos próprios: click_whatsapp, click_phone, click_cta, view_service, gallery_interaction, filter_project, search_project. Todos exigem analytics autorizado. Cada clique comercial gera um único evento; cta_intent=quote identifica solicitação de orçamento sem duplicar a conversão. Não representa lead confirmado. A pesquisa não transmite texto digitado. 
+
+Parâmetros disponíveis: page_name, page_path, service_name, cta_id, cta_text, cta_position, cta_intent, target_page, project_name, photo_label, project_filter. Criar variáveis de camada de dados com esses nomes e uma tag GA4 de evento usando {{Event}} com acionador de evento personalizado regex ^(click_whatsapp|click_phone|click_cta|view_service|gallery_interaction|filter_project|search_project)$ e consentimento adicional analytics_storage. Marcar click_whatsapp e click_phone como eventos-chave, não click_cta. page_view permanece automático. Não encaminhar stagnum_visitor_id como user_id.
+
+Na revogação, ga-disable-G-H6ZYV18YC9 é ativado antes do recarregamento, com tentativa de limpeza dos cookies GA conhecidos. Validar rede e consentimento no domínio definitivo.
+
+## Eventos disponíveis no `window.dataLayer` (referência inicial)
 
 | Evento | Quando ocorre | Campos |
 | --- | --- | --- |

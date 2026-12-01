@@ -144,17 +144,63 @@
       foot.append(link);
     }
 
-    // Eventos próprios aguardam permissão de analytics; não são enviados por si só.
-    if (parseConsent()?.analytics && /\/(servicos|filtracao-piscinas|aquecimento-piscinas|instalacao-saunas)\.html$/.test(location.pathname)) {
-      window.dataLayer.push({ event: 'view_service', page_path: location.pathname });
+    // Tagueamento centralizado: somente após autorização de estatísticas.
+    const pageName = location.pathname.split('/').pop()?.replace(/\.html$/, '') || 'home';
+    const page = pageName === 'index' ? 'home' : pageName;
+    const services = {'servicos':'catalogo','filtracao-piscinas':'filtracao_piscinas','aquecimento-piscinas':'aquecimento_piscinas','instalacao-saunas':'instalacao_saunas'};
+    const allowed = () => !!parseConsent()?.analytics && !window[GA_DISABLE];
+    const emit = (event, data = {}) => {
+      if (!allowed()) return;
+      window.dataLayer.push({event, page_name: page, page_path: location.pathname,
+        service_name: services[page] || '', cta_id:'', cta_text:'', cta_position:'',
+        cta_intent:'', project_name:'', photo_label:'', target_page:'', project_filter:'', ...data});
+    };
+    let serviceSeen = false;
+    function trackService() {
+      if (allowed() && services[page] && !serviceSeen) {
+        serviceSeen = true; emit('view_service');
+      }
     }
+    trackService();
+    window.addEventListener('stagnum:consent', trackService);
+    const slug = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,80);
     document.addEventListener('click', event => {
-      if (!parseConsent()?.analytics) return;
-      const whatsapp = event.target.closest?.('a[href*="wa.me/5521998543141"]');
-      if (whatsapp) window.dataLayer.push({ event: 'click_whatsapp', page_path: location.pathname });
-      const dot = event.target.closest?.('.photo-dot');
-      if (dot) window.dataLayer.push({ event: 'gallery_interaction', page_path: location.pathname, photo_label: dot.getAttribute('aria-label') });
+      if (!allowed()) return;
+      const target = event.target;
+      const dot = target.closest?.('.photo-dot');
+      if (dot) {
+        emit('gallery_interaction', {project_name: dot.closest('.photo-project')?.querySelector('h3')?.textContent.trim() || '', photo_label: dot.getAttribute('aria-label') || ''});
+        return;
+      }
+      const tab = target.closest?.('.tab[data-filter]');
+      if (tab) { emit('filter_project', {project_filter: tab.dataset.filter}); return; }
+      const a = target.closest?.('a[href]');
+      if (!a) return;
+      const href = a.getAttribute('href');
+      const whatsapp = /^https:\/\/wa\.me\/5521998543141(?:[/?#]|$)/.test(href);
+      const phone = /^tel:\+5521(?:998543141|995209339)$/.test(href);
+      const cta = a.matches('.btn,.button,.seo-button,.service-row,.work-actions a,.projects-heading a,.seo-service-grid a');
+      if (!whatsapp && !phone && !cta) return;
+      const position = a.closest('footer') ? 'footer' : a.closest('header') ? 'header' :
+        a.closest('.closing,.cta') ? 'closing' : a.closest('.hero,.seo-hero,.page-hero') ? 'hero' :
+        a.closest('.projects,.photo-portfolio') ? 'portfolio' : a.closest('.services,.seo-service-links') ? 'services' : 'content';
+      const label = (a.querySelector('h3,strong')?.textContent || a.textContent).replace(/\s+/g,' ').replace(/\s*\+\s*$/,'').trim().slice(0,100);
+      const intent = /solicitar or[cç]amento/i.test(label) ? 'quote' : whatsapp || phone || href === '#contato' ? 'contact' : 'explore';
+      const destination = whatsapp ? 'whatsapp' : phone ? 'phone' : href.split(/[?#]/)[0].replace(/\.html$/,'') || 'section';
+      const data = {cta_id: [page,position,slug(label)].join('_'),cta_text:label,cta_position:position,cta_intent:intent,target_page:destination};
+      // Um clique corresponde a um único evento comercial; orçamento é um parâmetro.
+      emit(whatsapp ? 'click_whatsapp' : phone ? 'click_phone' : 'click_cta', data);
     });
+    // Não envia texto digitado na busca: pode conter informação pessoal.
+    const search = document.querySelector('#obra-search');
+    let searchTimer;
+    search?.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      if (allowed() && search.value.trim()) searchTimer = setTimeout(() => {
+        if (search.value.trim()) emit('search_project');
+      }, 700);
+    });
+
   }
   window.StagnumPrivacy = Object.freeze({
     getConsent: () => parseConsent(),
