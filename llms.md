@@ -36,26 +36,24 @@ A galeria de fotografias fornecidas pela Stagnum inclui AFA (SP), Easy Botafogo,
 - Parque São Gonçalo - RJ: filtração e efeito hidráulico da cascata.
 - Majestic: mudança do sistema de climatização da piscina, de gás para bomba de calor.
 
-### Obras finalizadas informadas
+### Obras finalizadas em destaque
 
-Península Fit (iluminação); Bodytech Iguatemi Campinas (filtração, iluminação e climatização); Majestic (iluminação); Millenio (climatização); Living Wish Norte (piscina); Residência na Barra (filtração, iluminação e hidromassagem); Residência na Ilha do Governador (revestimento em vinil); New Time Motel (filtração e climatização); Policlínica Naval (geração de água quente e piscina de hidroterapia).
+Le Monde (iluminação dos espelhos d’água); HappyLand (filtração e antipânico); Solar D’Ampezzo (impermeabilização, deck e filtração); Residencial Maayan (iluminação); Front Lake (aquecimento e capa térmica); Residencial Estrellas Full (madeiramento de sauna seca); Bodytech Iguatemi Campinas (filtração, iluminação e climatização); Millenio (climatização); Majestic (iluminação); Living Wish Norte (piscina); Policlínica Naval (geração de água quente e piscina de hidroterapia); New Time Motel (filtração e climatização); Residência na Ilha do Governador (revestimento em vinil); Easy Botafogo (piscina e sauna a vapor, RJZ Cyrela); AFA, Pirassununga, SP (filtração e climatização de piscina de grande porte).
 
-### Obras em andamento informadas
+### Obras em andamento em destaque
 
-Only By Living (piscina e sauna a vapor); Blue Star Motel (filtração e climatização); Stillo Barra Residencial, Villa Santé, Gentileza Beon Porto Residencial, Residencial Laranjeiras e Conquista Max Norte (piscinas); Rio Hotel Residencial (climatização); Residência em Paraty (piscina).
-
-As listas acima foram atualizadas conforme o PDF de orientações enviado pelo cliente.
+Direcional: Gentileza Beon Porto, Conquista Max Norte, Stillo Barra Residencial, Villa Santé e Residencial Laranjeiras (piscinas). RJZ Cyrela: Only By Living (piscina e sauna). Rio Hotel Residencias (climatização da piscina); Blue Star Motel (filtração e climatização das piscinas); Construviva: Residência em Paraty (piscina, tratamento d’água e climatização).
 
 Galeria e obras: https://rvvaranda.github.io/stagnum-website/obras.html
 
 ## Endereço
 
-Estrada Coronel Pedro Correia, 740, salas 517 e 1013 — Jacarepaguá, Rio de Janeiro, RJ, Brasil. CEP 22775-090.
+Estrada Coronel Pedro Correia, 740, salas 517, 518 e 1013 — Jacarepaguá, Rio de Janeiro, RJ, Brasil. CEP 22775-090.
 
 ## Contatos
 
 - WhatsApp e telefone: +55 21 99854-3141
-- Telefone: +55 21 3837-4608
+- Telefone: +55 21 99520-9339
 
 ## Dados cadastrais informados
 
