@@ -32,6 +32,8 @@
   });
 
   const existing = parseConsent();
+  const GA_DISABLE = 'ga-disable-G-H6ZYV18YC9';
+  window[GA_DISABLE] = !existing?.analytics;
   const consentState = current => ({
     analytics_storage: current.analytics ? 'granted' : 'denied',
     ad_storage: current.marketing ? 'granted' : 'denied',
@@ -73,7 +75,24 @@
 
   function save(analytics, marketing) {
     const consent = { v: VERSION, analytics: !!analytics, marketing: !!marketing, at: new Date().toISOString() };
+    const previous = parseConsent();
+    // Disable GA before updating consent, including automatic events.
+    window[GA_DISABLE] = !consent.analytics;
     setCookie(CONSENT_COOKIE, JSON.stringify(consent));
+    const restart = gtmLoaded && (previous?.analytics !== consent.analytics || previous?.marketing !== consent.marketing);
+    if (!consent.analytics) {
+      deleteCookie(VISITOR_COOKIE);
+      window.dataLayer.push({ stagnum_visitor_id: null });
+      // Remove cookies for this GA destination at the site path and root.
+      for (const name of ['_ga', '_ga_H6ZYV18YC9']) {
+        for (const path of new Set([cookiePath, '/'])) {
+          document.cookie = `${name}=; Max-Age=0; Path=${path}; SameSite=Lax`;
+          document.cookie = `${name}=; Max-Age=0; Path=${path}; Domain=${location.hostname}; SameSite=Lax`;
+        }
+      }
+    }
+    // Reinitialize loaded tags on changed permissions, including late analytics opt-in.
+    if (restart) { location.reload(); return; }
     const id = syncVisitor(consent);
     window.gtag('consent', 'update', consentState(consent));
     window.dataLayer.push({ event: 'stagnum_consent_updated', consent_analytics: consent.analytics, consent_marketing: consent.marketing });
@@ -105,7 +124,7 @@
 
     modal = document.createElement('div');
     modal.id = 'stagnum-cookie-modal'; modal.className = 'stagnum-cookie-modal'; modal.hidden = true;
-    modal.innerHTML = `<div class="stagnum-cookie-panel" role="dialog" aria-modal="true" aria-labelledby="stagnum-cookie-title"><h2 id="stagnum-cookie-title">Preferências de privacidade</h2><p>Você pode alterar sua decisão quando quiser. As opções de análise e marketing começam desativadas.</p><div class="stagnum-cookie-option"><span><strong>Necessários</strong><small>Guardar sua preferência de consentimento.</small></span><span class="stagnum-cookie-required">Sempre ativos</span></div><label class="stagnum-cookie-option"><span><strong>Estatísticas</strong><small>Permitem criar um ID aleatório de visitante, caso analytics seja ativado futuramente.</small></span><input id="stagnum-analytics" type="checkbox"></label><label class="stagnum-cookie-option"><span><strong>Marketing</strong><small>Autoriza futuras tags de publicidade e personalização.</small></span><input id="stagnum-marketing" type="checkbox"></label><div class="stagnum-cookie-actions"><button type="button" data-consent="cancel">Voltar</button><button type="button" data-consent="reject">Rejeitar opcionais</button><button class="stagnum-cookie-primary" type="button" data-consent="save">Salvar escolhas</button></div></div>`;
+    modal.innerHTML = `<div class="stagnum-cookie-panel" role="dialog" aria-modal="true" aria-labelledby="stagnum-cookie-title"><h2 id="stagnum-cookie-title">Preferências de privacidade</h2><p>Você pode alterar sua decisão quando quiser. As opções de análise e marketing começam desativadas.</p><div class="stagnum-cookie-option"><span><strong>Necessários</strong><small>Guardar sua preferência de consentimento.</small></span><span class="stagnum-cookie-required">Sempre ativos</span></div><label class="stagnum-cookie-option"><span><strong>Estatísticas</strong><small>Permitem medir visitas e interações com o Google Analytics e criar um identificador aleatório de visitante.</small></span><input id="stagnum-analytics" type="checkbox"></label><label class="stagnum-cookie-option"><span><strong>Marketing</strong><small>Autoriza futuras tags de publicidade e personalização.</small></span><input id="stagnum-marketing" type="checkbox"></label><div class="stagnum-cookie-actions"><button type="button" data-consent="cancel">Voltar</button><button type="button" data-consent="reject">Rejeitar opcionais</button><button class="stagnum-cookie-primary" type="button" data-consent="save">Salvar escolhas</button></div></div>`;
 
     document.body.append(banner, modal);
     banner.hidden = !!existing;
