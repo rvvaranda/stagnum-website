@@ -24,6 +24,27 @@ Para conhecer a relação completa: https://rvvaranda.github.io/stagnum-website/
 
 As páginas descrevem o escopo informado, exemplos do portfólio e formas de contato; não são declarações de especificações, economias ou resultados não comprovados.
 
+## Equipamentos e Marcas
+
+Principais marcas com as quais a Stagnum trabalha, por categoria de equipamento (sem afirmar representação autorizada de cada marca):
+
+- Aquecimento a gás: Mastertemp, Rheem, Rinnai, Fluidra.
+- Bombas de calor: Rheem, Sibrape, Fluidra, Astralpool, Fromtherm, Nautilus, Sodramar, Tholz.
+- Trocadores de calor: Rheem, Sibrape, Fluidra, Astralpool, Fromtherm, Nautilus, Sodramar, Tholz.
+- Pressurizadores: Wilo, Texius, Megapress, Grundfos, Famac.
+- Boilers: Rinnai, Solis, Komeco.
+- Placas solares: Rinnai, Solis, Komeco.
+- Bombas centrífugas: Wilo, Texius, Grundfos, Famac, Schneider.
+- Bombas de piscina: Sibrape, Fluidra, Astralpool, Albacete, Jacuzzi, Syllent, Sodramar.
+- Filtros: Sibrape, Fluidra, Astralpool, Albacete, Jacuzzi, Syllent, Sodramar.
+- Geradores de cloro: Sibrape, Fluidra, Astralpool.
+- Geradores de vapor: Albacete, Sodramar, Incisor, Impercap.
+- Geradores de calor: Albacete, Sodramar, Incisor, Impercap.
+- Iluminação para piscinas: Tholz, Kavoa, Light Tech, Cristal Led.
+- Aspersores: RainBird.
+
+Relação completa: https://rvvaranda.github.io/stagnum-website/equipamentos-e-marcas.html
+
 ## Portfólio de obras
 
 A galeria de fotografias fornecidas pela Stagnum inclui AFA (SP), Easy Botafogo, Living Wish Norte, Mudrá, Maayan, Majestic, Living Parque Jardim, Fazenda, Policlínica Naval, Campinas, Parque São Gonçalo, Península Fit, Residência, Vivaz Andaraí, Vivaz Del Castilho e Le Monde. A identificação dos registros segue o documento FOTOS SITE-2027 enviado pelo cliente.

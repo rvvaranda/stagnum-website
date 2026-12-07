@@ -11,6 +11,7 @@
 - [Instalação de saunas secas e a vapor](https://rvvaranda.github.io/stagnum-website/instalacao-saunas.html): serviços para saunas e referências do portfólio.
 - [Obras](https://rvvaranda.github.io/stagnum-website/obras.html): portfólio com fotografias do acervo fornecido pela Stagnum e relação de obras publicadas.
 - [Produtos](https://rvvaranda.github.io/stagnum-website/produtos.html): equipamentos para piscinas, sistemas de água, aquecimento e saunas.
+- [Equipamentos e Marcas](https://rvvaranda.github.io/stagnum-website/equipamentos-e-marcas.html): categorias de equipamentos e principais marcas com as quais a Stagnum trabalha.
 - [Informações institucionais completas](https://rvvaranda.github.io/stagnum-website/llms.md): resumo em Markdown dos serviços, identificação e contatos.
 
 ## Identificação e contato
