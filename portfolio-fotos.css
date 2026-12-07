@@ -4,3 +4,8 @@
 
 /* Mesma hierarquia visual dos destaques da home, com carrosséis preservados. */
 .photo-project{display:flex;flex-direction:column}.photo-project-media{flex:none}.photo-project-info{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:25px 25px 28px}.photo-project-info>span.photo-location{font:700 13px/1.35 'Space Grotesk',sans-serif;letter-spacing:.095em;color:#087eaa;text-transform:uppercase}.photo-project-info h3{font:600 clamp(24px,2.45vw,34px)/1.15 'Space Grotesk',sans-serif;letter-spacing:-.055em;margin:15px 0 14px}.photo-project-info p{font:400 14px/1.75 'DM Sans',sans-serif;color:#5d7380;margin:0 0 10px}.photo-project-info>span.photo-type{display:inline-block;margin-top:auto;align-self:flex-start;font:400 11px/1.5 'DM Sans',sans-serif;letter-spacing:0;text-transform:none;border:1px solid #c8dee6;padding:8px 11px;color:#246782}.photo-project-info p:last-of-type{margin-bottom:22px}@media(max-width:650px){.photo-project-info{padding:22px}.photo-project-info h3{font-size:27px}.photo-project-info>span.photo-location{font-size:12px}}
+
+/* Deep links das obras: respeitam o cabeçalho fixo e a animação de entrada. */
+.photo-project[id]{scroll-margin-top:145px}
+.photo-project[id]:target{opacity:1;transform:none;outline:2px solid #138bb9;outline-offset:3px}
+@media(max-width:680px){.photo-project[id]{scroll-margin-top:125px}}
