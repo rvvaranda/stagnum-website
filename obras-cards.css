@@ -1,0 +1,36 @@
+/* Hierarquia dos cards da lista de obras; escopo exclusivo do portfólio. */
+.list .project-card { min-height: 260px; }
+.list .project-card h3 { margin: 10px 0 14px; overflow-wrap: anywhere; }
+.list .project-card .project-location { display: block; }
+.list .project-card .project-builder {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  margin: 0 0 15px; padding-left: 12px; border-left: 2px solid var(--blue);
+}
+.list .project-card .project-builder-label {
+  font-size: 10px; line-height: 1.4; font-weight: 700; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--muted);
+}
+.list .project-card .project-builder strong {
+  font: 700 19px/1.35 'Space Grotesk', 'DM Sans', sans-serif;
+  color: #10698b; overflow-wrap: anywhere;
+}
+.list .project-card .project-builder--unknown { border-color: var(--line); }
+.list .project-card .project-builder--unknown strong {
+  font: 500 14px/1.5 'DM Sans', sans-serif; color: var(--muted);
+}
+.list .project-card p { margin-bottom: 20px; }
+.list .project-card .project-status {
+  display: flex; align-items: center; gap: 8px; padding-top: 14px;
+  border-top: 1px solid var(--line); margin-top: auto;
+  color: #286044; font: 600 12px/1.5 'DM Sans', sans-serif;
+}
+.list .project-card[data-status="andamento"] .project-status { color: #85560c; }
+.list .project-card .project-status-dot {
+  display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+  background: currentColor; flex: 0 0 7px;
+}
+@media(max-width: 680px) {
+  .list .project-card { min-height: 0; }
+  .list .project-card .project-builder strong { font-size: 18px; }
+  .list .project-card .project-builder--unknown strong { font-size: 14px; }
+}
