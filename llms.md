@@ -51,6 +51,8 @@ A galeria de fotografias fornecidas pela Stagnum inclui AFA (SP), Easy Botafogo,
 
 ### Obras e serviços detalhados pelo cliente
 
+- Mudrá (RJZ Cyrela), Rio de Janeiro, RJ: Piscinas, espelhos d’água e sauna a vapor.
+
 - AFA Pirassununga, SP: sistema de filtração e climatização de piscina de grande porte.
 - Easy Botafogo, RJ: piscina e sauna a vapor do empreendimento.
 - Living Parque Jardim, Curicica, RJ: piscina do empreendimento.
