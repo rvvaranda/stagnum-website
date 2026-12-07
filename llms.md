@@ -55,7 +55,7 @@ A galeria de fotografias fornecidas pela Stagnum inclui AFA (SP), Easy Botafogo,
 
 - AFA Pirassununga, SP: sistema de filtração e climatização de piscina de grande porte.
 - Easy Botafogo, RJ: piscina e sauna a vapor do empreendimento.
-- Living Parque Jardim, Curicica, RJ: piscina do empreendimento.
+- Living Parque Jardim (RJZ Cyrela), Curicica, RJ: piscina do empreendimento.
 - Parque São Gonçalo - RJ: filtração e efeito hidráulico da cascata.
 - Majestic: mudança do sistema de climatização da piscina, de gás para bomba de calor.
 
