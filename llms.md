@@ -40,7 +40,7 @@ Principais marcas com as quais a Stagnum trabalha, por categoria de equipamento 
 - Geradores de cloro: Sibrape, Fluidra, Astralpool.
 - Geradores de vapor: Albacete, Sodramar, Incisor, Impercap.
 - Geradores de calor: Albacete, Sodramar, Incisor, Impercap.
-- Iluminação para piscinas: Tholz, Kavoa, Light Tech, Cristal Led.
+- Iluminação para piscinas: Tholz, Kawoa, Light Tech, Cristal Led.
 - Aspersores: RainBird.
 
 Relação completa: https://rvvaranda.github.io/stagnum-website/equipamentos-e-marcas.html
