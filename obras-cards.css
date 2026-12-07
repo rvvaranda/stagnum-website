@@ -14,23 +14,12 @@
   font-size: 11px;
 }
 .list .project-card .project-builder {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 2px 7px;
-  margin: 0 0 10px;
-}
-.list .project-card .project-builder-label {
-  font: 600 11px/1.4 'DM Sans', sans-serif;
-  color: var(--muted);
-}
-.list .project-card .project-builder strong {
-  font: 700 14px/1.4 'DM Sans', sans-serif;
-  color: #10698b;
+  font: 500 13px/1.45 'DM Sans', sans-serif;
+  color: #557684;
+  margin: 0 0 12px;
   overflow-wrap: anywhere;
-  min-width: 0;
 }
-.list .project-card p { margin: 0 0 14px; font-size: 14px; line-height: 1.55; }
+.list .project-card p { margin: 0 0 12px; font-size: 14px; line-height: 1.55; color: var(--ink); }
 .list .project-card .project-status {
   display: flex; align-items: center; gap: 7px; padding-top: 10px;
   border-top: 1px solid var(--line); margin-top: auto;
