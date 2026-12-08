@@ -63,7 +63,7 @@ A galeria de fotografias fornecidas pela Stagnum inclui AFA (SP), Easy Botafogo,
 
 ### Obras finalizadas em destaque
 
-Le Monde (iluminação dos espelhos d’água); HappyLand (filtração e antipânico); Solar D’Ampezzo (impermeabilização, deck e filtração); Residencial Maayan (iluminação); Front Lake (aquecimento e capa térmica); Residencial Estrellas Full (madeiramento de sauna seca); Bodytech Iguatemi Campinas (filtração, iluminação e climatização); Millenio (climatização); Majestic (iluminação); Living Wish Norte (piscina); Policlínica Naval (geração de água quente e piscina de hidroterapia); New Time Motel (filtração e climatização); Residência na Ilha do Governador (revestimento em vinil); Easy Botafogo (piscina e sauna a vapor, RJZ Cyrela); AFA, Pirassununga, SP (filtração e climatização de piscina de grande porte).
+Le Monde (iluminação dos espelhos d’água); HappyLand (filtração e antipânico); Solar D’Ampezzo (impermeabilização, deck e filtração); Residencial Maayan (iluminação); Front Lake (aquecimento e capa térmica); Residencial Estrellas Full (madeiramento de sauna seca); Bodytech Iguatemi Campinas (filtração, iluminação e climatização); Millenio (climatização); Majestic (iluminação); Living Wish Norte (piscina, RJZ Cyrela); Policlínica Naval (geração de água quente e piscina de hidroterapia); New Time Motel (filtração e climatização); Residência na Ilha do Governador (revestimento em vinil); Easy Botafogo (piscina e sauna a vapor, RJZ Cyrela); AFA, Pirassununga, SP (filtração e climatização de piscina de grande porte).
 
 ### Obras em andamento em destaque
 
