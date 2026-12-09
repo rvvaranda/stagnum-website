@@ -179,7 +179,7 @@
       const href = a.getAttribute('href');
       const whatsapp = /^https:\/\/wa\.me\/5521998543141(?:[/?#]|$)/.test(href);
       const phone = /^tel:\+5521(?:998543141|995209339)$/.test(href);
-      const cta = a.matches('.btn,.button,.seo-button,.service-row,.work-actions a,.projects-heading a,.seo-service-grid a');
+      const cta = a.matches('.btn,.button,.seo-button,.service-row,.work-actions a,.projects-heading a,.seo-service-grid a,.work-gallery-link');
       if (!whatsapp && !phone && !cta) return;
       const position = a.closest('footer') ? 'footer' : a.closest('header') ? 'header' :
         a.closest('.closing,.cta') ? 'closing' : a.closest('.hero,.seo-hero,.page-hero') ? 'hero' :
@@ -187,7 +187,8 @@
       const label = (a.querySelector('h3,strong')?.textContent || a.textContent).replace(/\s+/g,' ').replace(/\s*\+\s*$/,'').trim().slice(0,100);
       const intent = /solicitar or[cç]amento/i.test(label) ? 'quote' : whatsapp || phone || href === '#contato' ? 'contact' : 'explore';
       const destination = whatsapp ? 'whatsapp' : phone ? 'phone' : href.split(/[?#]/)[0].replace(/\.html$/,'') || 'section';
-      const data = {cta_id: [page,position,slug(label)].join('_'),cta_text:label,cta_position:position,cta_intent:intent,target_page:destination};
+      const project = a.matches('.work-gallery-link') ? a.closest('.work')?.querySelector('h3')?.textContent.trim() || '' : '';
+      const data = {cta_id: [page,position,slug(label),...(project ? [slug(project)] : [])].join('_'),cta_text:label,cta_position:position,cta_intent:intent,target_page:destination,...(project ? {project_name:project} : {})};
       // Um clique corresponde a um único evento comercial; orçamento é um parâmetro.
       emit(whatsapp ? 'click_whatsapp' : phone ? 'click_phone' : 'click_cta', data);
     });
